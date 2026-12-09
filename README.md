@@ -1,5 +1,4 @@
-# Currently, I'm a 2st-year student at the Royal University of Phnom Penh (RUPP), majoring in Computer Science and Engineering. I'm passionate about building modern web applications, developing my programming skills, and creating meaningful digital experiences.
-
+Wᴇʟᴄᴏᴍᴇ ɪ`ᴍ Vᴜɴ Kʜᴇᴍʀᴀ. Cᴜʀʀᴇɴᴛʟʏ, I'ᴍ ᴀ 𝟸sᴛ-ʏᴇᴀʀ sᴛᴜᴅᴇɴᴛ ᴀᴛ ᴛʜᴇ Rᴏʏᴀʟ Uɴɪᴠᴇʀsɪᴛʏ ᴏғ Pʜɴᴏᴍ Pᴇɴʜ (RUPP), ᴍᴀᴊᴏʀɪɴɢ ɪɴ Cᴏᴍᴘᴜᴛᴇʀ Sᴄɪᴇɴᴄᴇ ᴀɴᴅ Eɴɢɪɴᴇᴇʀɪɴɢ. I'ᴍ ᴘᴀssɪᴏɴᴀᴛᴇ ᴀʙᴏᴜᴛ ʙᴜɪʟᴅɪɴɢ ᴍᴏᴅᴇʀɴ ᴡᴇʙ ᴀᴘᴘʟɪᴄᴀᴛɪᴏɴs, ᴅᴇᴠᴇʟᴏᴘɪɴɢ ᴍʏ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ sᴋɪʟʟs, ᴀɴᴅ ᴄʀᴇᴀᴛɪɴɢ ᴍᴇᴀɴɪɴɢғᴜʟ ᴅɪɢɪᴛᴀʟ.
 💻  Frontend & Backend Developer
 
 🌐 Passionate about building modern web 
