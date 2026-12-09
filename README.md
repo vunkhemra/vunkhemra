@@ -1,4 +1,4 @@
-# 👋 Hi , I'm Vun Khemra
+# Currently, I'm a 2st-year student at the Royal University of Phnom Penh (RUPP), majoring in Computer Science and Engineering. I'm passionate about building modern web applications, developing my programming skills, and creating meaningful digital experiences.
 
 💻  Frontend & Backend Developer
 
