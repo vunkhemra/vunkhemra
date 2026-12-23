@@ -1,7 +1,8 @@
 <!-- HEADER BANNER (Generated via URL - no extra file needed) -->
 <!-- HEADER BANNER (Reliable URL generator - no extra file needed) -->
+<!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:130f26,50:3b2763,100:6d3da6&height=230&section=header&text=VUN%20KHEMRA&fontSize=46&fontColor=e9d5ff&fontAlignY=38&desc=CSE%20UNDERGRADUATE%20@%20RUPP%20|%20FULL-STACK%20WEB%20AND%20APIs&descSize=15&descColor=c4b5fd&descAlignY=62&animation=fadeIn" alt="Vun Khemra Profile Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Vun Khemra Profile Banner" width="100%" />
 </div>
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=900&height=120&lines=%3E+hello_world()%3A+VUN+KHEMRA;CSE+Undergraduate+%40+RUPP;Full-Stack+Web+%26+RESTful+API+Developer" alt="Vun Khemra Profile Banner" />
