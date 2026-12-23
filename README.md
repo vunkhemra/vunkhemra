@@ -1,9 +1,7 @@
-<!-- HEADER BANNER -->
+<!-- HEADER BANNER (Generated via URL - no extra file needed) -->
 <div align="center">
-  <img src="assets/banner.svg" alt="Vun Khemra Profile Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:130f26,50:3b2763,100:6d3da6&height=230&section=header&text=VUN%20KHEMRA&fontSize=46&fontColor=e9d5ff&fontAlignY=38&desc=CSE%20UNDERGRADUATE%20%40%20RUPP%20%7C%20FULL-STACK%20WEB%20%26%20APIs&descSize=15&descColor=c4b5fd&descAlignY=62&animation=fadeIn" alt="Vun Khemra Profile Banner" width="100%" />
 </div>
-
-<br/>
 
 <!-- ROW 1: STATUS BADGES -->
 <div align="center">
@@ -66,20 +64,14 @@ I enjoy turning programming concepts into working full-stack web applications, R
 
 ### 📁 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/school-management-api-2026">
-        <img src="assets/project-card-1.svg" alt="School Management System API" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/itkmeng87-lang">
-        <img src="assets/project-card-2.svg" alt="Lifelearn Portfolio Platform" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/school-management-api-2026">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=school-management-api-2026&repo=School-Management-System&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa&icon_color=a78bfa" alt="School Management System" />
+  </a>
+  <a href="https://github.com/itkmeng87-lang/vunkhemrashowportfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=itkmeng87-lang&repo=vunkhemrashowportfolio&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa&icon_color=a78bfa" alt="Portfolio" />
+  </a>
+</div>
 
 <details>
   <summary>✦ <b>School Management System API — Features & technical highlights</b></summary>
