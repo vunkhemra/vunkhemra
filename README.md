@@ -1,6 +1,9 @@
 <!-- HEADER BANNER (Generated via URL - no extra file needed) -->
 <!-- HEADER BANNER (Reliable URL generator - no extra file needed) -->
 <div align="center">
+  <img src="https://placehold.co/1200x260/18122b/d8b4fe.png?text=VUN+KHEMRA%0ACSE+UNDERGRADUATE+%40+RUPP&font=montserrat" alt="Vun Khemra Profile Banner" width="100%" />
+</div>
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=900&height=120&lines=%3E+hello_world()%3A+VUN+KHEMRA;CSE+Undergraduate+%40+RUPP;Full-Stack+Web+%26+RESTful+API+Developer" alt="Vun Khemra Profile Banner" />
 </div>
 
