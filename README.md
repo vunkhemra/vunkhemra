@@ -5,7 +5,7 @@
   <img src="assets/banner.svg" alt="Vun Khemra Profile Banner" width="100%" />
 </div>
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=900&height=120&lines=%3E+hello_world()%3A+VUN+KHEMRA;CSE+Undergraduate+%40+RUPP;Full-Stack+Web+%26+RESTful+API+Developer" alt="Vun Khemra Profile Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=900&height=120&lines=%3E+hello_world()%3A+Vun+Khemra;CSE+Undergraduate+%40+RUPP;Full-Stack+Web+%26+RESTful+API+Developer" alt="Vun Khemra Profile Banner" />
 </div>
 
 <!-- ROW 1: STATUS BADGES -->
@@ -23,9 +23,12 @@
   <a href="https://github.com/vunkhemra?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Repositories-3b2763?style=flat-square&logo=github&logoColor=white&labelColor=181824" alt="Repositories" />
   </a>
-  <a href="https://github.com/itkmeng87-lang">
-    <img src="https://img.shields.io/badge/Projects-@itkmeng87--lang-3b2763?style=flat-square&logo=github&logoColor=white&labelColor=181824" alt="Projects Account" />
-  </a>
+</div>
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vunkhemra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa&icon_color=a78bfa" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vunkhemra&layout=compact&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa" alt="Top Languages" />
 </div>
 
 ---
@@ -62,45 +65,4 @@ I enjoy turning programming concepts into working full-stack web applications, R
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="40" height="40" alt="Postman" />
 </p>
 
-**Core Foundations**
-`Data Structures` • `Object-Oriented Programming` • `RESTful APIs` • `Database Design` • `UI/UX Systems`
 
----
-
-### 📁 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/school-management-api-2026">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=school-management-api-2026&repo=School-Management-System&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa&icon_color=a78bfa" alt="School Management System" />
-  </a>
-  <a href="https://github.com/itkmeng87-lang/vunkhemrashowportfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=itkmeng87-lang&repo=vunkhemrashowportfolio&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa&icon_color=a78bfa" alt="Portfolio" />
-  </a>
-</div>
-
-<details>
-  <summary>✦ <b>School Management System API — Features & technical highlights</b></summary>
-  <br/>
-  <ul>
-    <li>Full-stack Laravel 10 RESTful API backed by containerized PostgreSQL in Docker.</li>
-    <li>Implements Laravel Sanctum authentication, role-based access control middleware, and 26 relational entities.</li>
-  </ul>
-</details>
-
-<details>
-  <summary>✦ <b>Lifelearn Portfolio Platform — Features & technical highlights</b></summary>
-  <br/>
-  <ul>
-    <li>Built with React.js, Tailwind CSS, and Framer Motion featuring dark-slate themes and animated particle backgrounds.</li>
-    <li>Dedicated dual showcase for software development (<code>lifelearncoder</code>) and photography/videography (<code>lifelearngraphy</code>).</li>
-  </ul>
-</details>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vunkhemra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa&icon_color=a78bfa" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vunkhemra&layout=compact&theme=tokyonight&hide_border=true&bg_color=161424&title_color=a78bfa" alt="Top Languages" />
-</div>
