@@ -154,51 +154,73 @@
       <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze" />
 
       
-      <text x="365" y="68" fill="#a78bfa" font-family="monospace" font-size="16" font-weight="600">&gt; hello_world():</text>
-      <rect x="525" y="54" width="9" height="17" fill="#c084fc">
+      <text x="362" y="64" fill="#a78bfa" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="16" font-weight="700" letter-spacing="1">&gt; hello_world():</text>
+      <rect x="532" y="50" width="9" height="17" fill="#c084fc">
         <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
       </rect>
 
       
-      <rect x="335" y="82" width="5" height="44" rx="2.5" fill="#a855f7">
+      <rect x="335" y="82" width="6" height="42" fill="#a855f7">
         <animate attributeName="fill" values="#a855f7;#e9d5ff;#a855f7" dur="3s" repeatCount="indefinite" />
       </rect>
-      <text x="358" y="117" fill="#d8b4fe" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="40" font-weight="800" letter-spacing="3">VUN KHEMRA</text>
 
       
-      <line x1="335" y1="142" x2="425" y2="142" stroke="#7e5bef" stroke-width="1.5" />
-      <text x="600" y="147" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="middle">CSE UNDERGRADUATE @ RUPP</text>
-      <line x1="775" y1="142" x2="865" y2="142" stroke="#7e5bef" stroke-width="1.5" />
+      <g fill="#d8b4fe" transform="translate(362, 82)">
+        
+        <path d="M0 0 H7 V28 H0 Z M28 0 H35 V28 H28 Z M7 28 H14 V35 H7 Z M21 28 H28 V35 H21 Z M14 35 H21 V42 H14 Z" />
+        
+        <path d="M45 0 H52 V35 H45 Z M73 0 H80 V35 H73 Z M52 35 H73 V42 H52 Z" />
+        
+        <path d="M90 0 H97 V42 H90 Z M118 0 H125 V42 H118 Z M97 7 H104 V21 H97 Z M104 14 H111 V28 H104 Z M111 21 H118 V35 H111 Z" />
+
+        
+        <path d="M150 0 H157 V42 H150 Z M178 0 H185 V14 H178 Z M171 14 H178 V21 H171 Z M157 18 H171 V25 H157 Z M171 25 H178 V32 H171 Z M178 32 H185 V42 H178 Z" />
+        
+        <path d="M195 0 H202 V42 H195 Z M223 0 H230 V42 H223 Z M202 18 H223 V25 H202 Z" />
+        
+        <path d="M240 0 H272 V7 H240 Z M240 7 H247 V35 H240 Z M247 18 H267 V25 H247 Z M240 35 H272 V42 H240 Z" />
+        
+        <path d="M282 0 H289 V42 H282 Z M317 0 H324 V42 H317 Z M289 7 H296 V18 H289 Z M310 7 H317 V18 H310 Z M296 14 H310 V24 H296 Z" />
+        
+        <path d="M334 0 H362 V7 H334 Z M334 7 H341 V42 H334 Z M362 7 H369 V18 H362 Z M341 18 H362 V25 H341 Z M355 25 H362 V33 H355 Z M362 33 H369 V42 H362 Z" />
+        
+        <path d="M386 0 H407 V7 H386 Z M379 7 H386 V42 H379 Z M407 7 H414 V42 H407 Z M386 21 H407 V28 H386 Z" />
+      </g>
 
       
-      <rect x="245" y="166" width="710" height="38" rx="12" fill="#18122b" fill-opacity="0.85" stroke="#7e5bef" stroke-width="1.5" />
-      <text x="342" y="190" fill="#e9d5ff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">&lt;/&gt;  Full-Stack Web</text>
-      <line x1="438" y1="175" x2="438" y2="195" stroke="#4c3575" stroke-width="1.5" />
-      <text x="528" y="190" fill="#e9d5ff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">◈  RESTful APIs</text>
-      <line x1="618" y1="175" x2="618" y2="195" stroke="#4c3575" stroke-width="1.5" />
-      <text x="698" y="190" fill="#e9d5ff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">ılı  UI / UX Design</text>
-      <line x1="778" y1="175" x2="778" y2="195" stroke="#4c3575" stroke-width="1.5" />
-      <text x="862" y="190" fill="#e9d5ff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">⚙  IT Systems</text>
+      <line x1="335" y1="144" x2="425" y2="144" stroke="#7e5bef" stroke-width="1.5" />
+      <text x="600" y="149" fill="#c4b5fd" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="14" font-weight="700" letter-spacing="3.5" text-anchor="middle">CSE UNDERGRADUATE @ RUPP</text>
+      <line x1="775" y1="144" x2="865" y2="144" stroke="#7e5bef" stroke-width="1.5" />
 
       
-      <g font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#e9d5ff" text-anchor="middle">
-        <rect x="330" y="218" width="76" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
-        <text x="368" y="235">React</text>
+      <rect x="245" y="168" width="710" height="38" rx="12" fill="#18122b" fill-opacity="0.85" stroke="#7e5bef" stroke-width="1.5" />
+      <text x="342" y="192" fill="#e9d5ff" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="13" font-weight="700" text-anchor="middle">&lt;/&gt; Full-Stack Web</text>
+      <line x1="438" y1="177" x2="438" y2="197" stroke="#4c3575" stroke-width="1.5" />
+      <text x="528" y="192" fill="#e9d5ff" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="13" font-weight="700" text-anchor="middle">◈ RESTful APIs</text>
+      <line x1="618" y1="177" x2="618" y2="197" stroke="#4c3575" stroke-width="1.5" />
+      <text x="698" y="192" fill="#e9d5ff" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="13" font-weight="700" text-anchor="middle">ılı UI / UX Design</text>
+      <line x1="778" y1="177" x2="778" y2="197" stroke="#4c3575" stroke-width="1.5" />
+      <text x="862" y="192" fill="#e9d5ff" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="13" font-weight="700" text-anchor="middle">⚙ IT Systems</text>
 
-        <rect x="416" y="218" width="84" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
-        <text x="458" y="235">Laravel</text>
+      
+      <g font-family="&#39;Courier New&#39;, Courier, monospace" font-size="12" font-weight="700" fill="#e9d5ff" text-anchor="middle">
+        <rect x="330" y="220" width="76" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
+        <text x="368" y="237">React</text>
 
-        <rect x="510" y="218" width="74" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
-        <text x="547" y="235">Java</text>
+        <rect x="416" y="220" width="84" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
+        <text x="458" y="237">Laravel</text>
 
-        <rect x="594" y="218" width="80" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
-        <text x="634" y="235">Python</text>
+        <rect x="510" y="220" width="74" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
+        <text x="547" y="237">Java</text>
 
-        <rect x="684" y="218" width="74" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
-        <text x="721" y="235">C / C++</text>
+        <rect x="594" y="220" width="80" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
+        <text x="634" y="237">Python</text>
 
-        <rect x="768" y="218" width="102" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
-        <text x="819" y="235">PostgreSQL</text>
+        <rect x="684" y="220" width="74" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
+        <text x="721" y="237">C / C++</text>
+
+        <rect x="768" y="220" width="102" height="26" rx="8" fill="#1e1636" stroke="#7e5bef" stroke-width="1.2" />
+        <text x="819" y="237">PostgreSQL</text>
       </g>
     </g>
   </g>
